@@ -1,0 +1,117 @@
+[
+    {
+        "label": "smtplib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "smtplib",
+        "description": "smtplib",
+        "detail": "smtplib",
+        "documentation": {}
+    },
+    {
+        "label": "MIMEText",
+        "importPath": "email.mime.text",
+        "description": "email.mime.text",
+        "isExtraImport": true,
+        "detail": "email.mime.text",
+        "documentation": {}
+    },
+    {
+        "label": "MIMEMultipart",
+        "importPath": "email.mime.multipart",
+        "description": "email.mime.multipart",
+        "isExtraImport": true,
+        "detail": "email.mime.multipart",
+        "documentation": {}
+    },
+    {
+        "label": "smtp_server",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "smtp_server = \"104.21.49.149\"  # Your SMTP server IP\nsmtp_port = 587  # TLS Port\nsender_email = \"support@chanderdesh.com\"\nrecipient_email = \"lipuahmedazaz79@gmail.com\"\npassword = \"@Galaxy1234\"  # Your email password or app password\n# Create the email\nmessage = MIMEMultipart()\nmessage[\"From\"] = sender_email\nmessage[\"To\"] = recipient_email\nmessage[\"Subject\"] = \"Test Email\"",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "smtp_port",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "smtp_port = 587  # TLS Port\nsender_email = \"support@chanderdesh.com\"\nrecipient_email = \"lipuahmedazaz79@gmail.com\"\npassword = \"@Galaxy1234\"  # Your email password or app password\n# Create the email\nmessage = MIMEMultipart()\nmessage[\"From\"] = sender_email\nmessage[\"To\"] = recipient_email\nmessage[\"Subject\"] = \"Test Email\"\nbody = \"This is a test email sent using Python.\"",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "sender_email",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "sender_email = \"support@chanderdesh.com\"\nrecipient_email = \"lipuahmedazaz79@gmail.com\"\npassword = \"@Galaxy1234\"  # Your email password or app password\n# Create the email\nmessage = MIMEMultipart()\nmessage[\"From\"] = sender_email\nmessage[\"To\"] = recipient_email\nmessage[\"Subject\"] = \"Test Email\"\nbody = \"This is a test email sent using Python.\"\nmessage.attach(MIMEText(body, \"plain\"))",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "recipient_email",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "recipient_email = \"lipuahmedazaz79@gmail.com\"\npassword = \"@Galaxy1234\"  # Your email password or app password\n# Create the email\nmessage = MIMEMultipart()\nmessage[\"From\"] = sender_email\nmessage[\"To\"] = recipient_email\nmessage[\"Subject\"] = \"Test Email\"\nbody = \"This is a test email sent using Python.\"\nmessage.attach(MIMEText(body, \"plain\"))\ntry:",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "password",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "password = \"@Galaxy1234\"  # Your email password or app password\n# Create the email\nmessage = MIMEMultipart()\nmessage[\"From\"] = sender_email\nmessage[\"To\"] = recipient_email\nmessage[\"Subject\"] = \"Test Email\"\nbody = \"This is a test email sent using Python.\"\nmessage.attach(MIMEText(body, \"plain\"))\ntry:\n    # Establish connection with the server",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "message",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "message = MIMEMultipart()\nmessage[\"From\"] = sender_email\nmessage[\"To\"] = recipient_email\nmessage[\"Subject\"] = \"Test Email\"\nbody = \"This is a test email sent using Python.\"\nmessage.attach(MIMEText(body, \"plain\"))\ntry:\n    # Establish connection with the server\n    with smtplib.SMTP(smtp_server, smtp_port) as server:\n        server.starttls()  # Secure the connection using TLS",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "message[\"From\"]",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "message[\"From\"] = sender_email\nmessage[\"To\"] = recipient_email\nmessage[\"Subject\"] = \"Test Email\"\nbody = \"This is a test email sent using Python.\"\nmessage.attach(MIMEText(body, \"plain\"))\ntry:\n    # Establish connection with the server\n    with smtplib.SMTP(smtp_server, smtp_port) as server:\n        server.starttls()  # Secure the connection using TLS\n        server.login(sender_email, password)",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "message[\"To\"]",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "message[\"To\"] = recipient_email\nmessage[\"Subject\"] = \"Test Email\"\nbody = \"This is a test email sent using Python.\"\nmessage.attach(MIMEText(body, \"plain\"))\ntry:\n    # Establish connection with the server\n    with smtplib.SMTP(smtp_server, smtp_port) as server:\n        server.starttls()  # Secure the connection using TLS\n        server.login(sender_email, password)\n        server.sendmail(sender_email, recipient_email, message.as_string())",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "message[\"Subject\"]",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "message[\"Subject\"] = \"Test Email\"\nbody = \"This is a test email sent using Python.\"\nmessage.attach(MIMEText(body, \"plain\"))\ntry:\n    # Establish connection with the server\n    with smtplib.SMTP(smtp_server, smtp_port) as server:\n        server.starttls()  # Secure the connection using TLS\n        server.login(sender_email, password)\n        server.sendmail(sender_email, recipient_email, message.as_string())\n        print(\"Email sent successfully\")",
+        "detail": "main",
+        "documentation": {}
+    },
+    {
+        "label": "body",
+        "kind": 5,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "body = \"This is a test email sent using Python.\"\nmessage.attach(MIMEText(body, \"plain\"))\ntry:\n    # Establish connection with the server\n    with smtplib.SMTP(smtp_server, smtp_port) as server:\n        server.starttls()  # Secure the connection using TLS\n        server.login(sender_email, password)\n        server.sendmail(sender_email, recipient_email, message.as_string())\n        print(\"Email sent successfully\")\nexcept Exception as e:",
+        "detail": "main",
+        "documentation": {}
+    }
+]

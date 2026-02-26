@@ -1,0 +1,179 @@
+/* Bella & Luxe Size & Care Guide Styles */
+
+:root {
+  --primary: #7b2d26;
+  --bg: #fff;
+  --gray: #555;
+  --muted: #999;
+  --radius: 12px;
+  --font: 'Georgia', serif;
+  --shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font);
+}
+
+body {
+  background: var(--bg);
+  color: var(--gray);
+  font-size: 16px;
+  line-height: 1.7;
+  min-height: 100vh;
+  padding-bottom: 3rem;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--bg);
+  border-bottom: 1px solid #eee;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.site-header h1 {
+  color: var(--primary);
+  font-size: 1.6rem;
+  user-select: none;
+}
+
+.site-header nav a {
+  margin-left: 1.5rem;
+  color: var(--gray);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.site-header nav a:hover,
+.site-header nav a[aria-current='page'] {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.size-care-container {
+  max-width: 900px;
+  margin: 3rem auto 4rem;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  user-select: text;
+}
+
+.size-care-container h2 {
+  font-size: 2.2rem;
+  color: var(--primary);
+  margin-bottom: 2rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.size-care-container h3 {
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-weight: 600;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 0.4rem;
+}
+
+.size-care-container p,
+.size-care-container ul,
+.size-care-container table {
+  font-size: 1.1rem;
+  color: var(--gray);
+  margin-bottom: 1rem;
+  line-height: 1.7;
+}
+
+.size-care-container ul {
+  padding-left: 1.5rem;
+  list-style-type: disc;
+}
+
+.size-care-container ul li {
+  margin-bottom: 0.5rem;
+}
+
+.size-care-container a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.size-care-container a:hover {
+  color: #5e201b;
+}
+
+.dimensions-table,
+.care-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 1.5rem;
+}
+
+.dimensions-table th,
+.dimensions-table td,
+.care-table th,
+.care-table td {
+  border: 1px solid #ddd;
+  padding: 0.75rem 1rem;
+  text-align: left;
+  vertical-align: middle;
+}
+
+.dimensions-table th,
+.care-table th {
+  background-color: var(--light);
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  background: #f9f9f9;
+  user-select: none;
+  margin-top: 4rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .size-care-container {
+    margin: 2rem 1rem 3rem;
+    padding: 0 1rem;
+    gap: 2rem;
+  }
+
+  .size-care-container h2 {
+    font-size: 1.8rem;
+  }
+
+  .size-care-container h3 {
+    font-size: 1.5rem;
+  }
+
+  .size-care-container p,
+  .size-care-container ul,
+  .size-care-container table {
+    font-size: 1rem;
+  }
+
+  .dimensions-table th,
+  .dimensions-table td,
+  .care-table th,
+  .care-table td {
+    padding: 0.5rem 0.75rem;
+  }
+}

@@ -1,0 +1,174 @@
+/* Bella & Luxe About Us Page Styles */
+
+:root {
+  --primary: #7b2d26;
+  --bg: #fff;
+  --light: #fdf9f7;
+  --gray: #555;
+  --muted: #999;
+  --radius: 12px;
+  --font: 'Georgia', serif;
+  --shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font);
+}
+
+body {
+  background: var(--bg);
+  color: var(--gray);
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--bg);
+  border-bottom: 1px solid #eee;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.site-header h1 {
+  color: var(--primary);
+  font-size: 1.6rem;
+  user-select: none;
+}
+
+.site-header nav a {
+  margin-left: 1.5rem;
+  color: var(--gray);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.site-header nav a:hover,
+.site-header nav a[aria-current="page"] {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: 3rem auto 4rem;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+.about-container section {
+  user-select: text;
+}
+
+.about-container h2 {
+  font-size: 2rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.about-container p {
+  font-size: 1.1rem;
+  color: var(--gray);
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.media-grid {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+  justify-content: center;
+}
+
+.media-grid img,
+.media-grid video {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  max-width: 280px;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.media-grid video {
+  max-height: 200px;
+}
+
+.ethical-sourcing ul {
+  margin-left: 1.5rem;
+  list-style-type: disc;
+  color: var(--gray);
+  font-size: 1.1rem;
+}
+
+.cta-shop {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+  font-size: 1.2rem;
+  padding: 1rem 2.5rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 700;
+  display: inline-block;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+.btn-primary:hover {
+  background-color: #5e201b;
+}
+
+.site-footer {
+  text-align: center;
+  padding: 2rem 1rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+  background: #f9f9f9;
+  user-select: none;
+  margin-top: 4rem;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .about-container {
+    margin: 2rem 1rem 3rem;
+    gap: 2rem;
+  }
+
+  .media-grid {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .media-grid img,
+  .media-grid video {
+    max-width: 100%;
+    max-height: 250px;
+  }
+
+  .btn-primary {
+    width: 100%;
+    padding: 1rem 0;
+  }
+}

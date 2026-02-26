@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop | Bella & Luxe</title>
+  <link rel="stylesheet" href="shop.css" />
+</head>
+<body>
+   <header class="header">
+    <h1>BELLA & LUXE</h1>
+    <nav><a href="#">Cart</a></nav>
+  </header>
+
+  <main class="shop-container">
+    <!-- Sidebar Filters -->
+    <aside class="filters">
+      <h2>Filter Options</h2>
+      <div class="filter-group">
+        <h4>Category</h4>
+        <label><input type="checkbox" /> Tote</label>
+        <label><input type="checkbox" /> Crossbody</label>
+        <label><input type="checkbox" /> Shoulder</label>
+        <label><input type="checkbox" /> Clutch</label>
+      </div>
+      <div class="filter-group">
+        <h4>Color</h4>
+        <div class="color-swatches">
+          <span class="swatch black"></span>
+          <span class="swatch brown"></span>
+          <span class="swatch tan"></span>
+          <span class="swatch red"></span>
+        </div>
+      </div>
+      <div class="filter-group">
+        <h4>Price</h4>
+        <label><input type="checkbox" /> $100–$199</label>
+        <label><input type="checkbox" /> $200–$299</label>
+        <label><input type="checkbox" /> $300+</label>
+      </div>
+      <div class="filter-group">
+        <h4>Material</h4>
+        <label><input type="checkbox" /> Pebbled</label>
+        <label><input type="checkbox" /> Smooth</label>
+        <label><input type="checkbox" /> Croc-Embossed</label>
+      </div>
+    </aside>
+
+    <!-- Products Section -->
+    <section class="products">
+      <div class="sort-bar">
+        <span>Sort by:</span>
+        <select>
+          <option selected>Best Selling</option>
+          <option>Newest First</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+      </div>
+
+      <div class="collection-tabs">
+        <button class="active">All Bags</button>
+        <button>Totes</button>
+        <button>Crossbodies</button>
+        <button>Clutches</button>
+      </div>
+
+      <div class="product-grid">
+        <div class="product-card">
+          <div class="image-container">
+            <img src="https://placehold.co/250x300" alt="Bag Front" />
+            <img class="hover-image" src="https://placehold.co/250x300?text=Model+View" alt="Bag Model" />
+          </div>
+          <h4>Aria Crossbody</h4>
+          <p class="price">$345</p>
+          <p class="discounted">$295 <span class="percentage">(15% OFF)</span></p>
+          <button>Quick View</button>
+        </div>
+
+        <div class="product-card">
+          <div class="image-container">
+            <img src="https://placehold.co/250x300" alt="Bag Front" />
+            <img class="hover-image" src="https://placehold.co/250x300?text=Model+View" alt="Bag Model" />
+          </div>
+          <h4>Milano Tote</h4>
+          <p class="price">$399</p>
+          <p class="discounted">$349 <span class="percentage">(13% OFF)</span></p>
+          <button>Quick View</button>
+        </div>
+
+        <div class="product-card">
+          <div class="image-container">
+            <img src="https://placehold.co/250x300" alt="Bag Front" />
+            <img class="hover-image" src="https://placehold.co/250x300?text=Model+View" alt="Bag Model" />
+          </div>
+          <h4>Venice Clutch</h4>
+          <p class="price">$250</p>
+          <p class="discounted">$199 <span class="percentage">(20% OFF)</span></p>
+          <button>Quick View</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shop-footer">
+    <p>&copy; 2025 Bella & Luxe. All rights reserved.</p>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const filters = document.querySelector(".filters");
+      const toggle = document.querySelector(".filters h2");
+      toggle.addEventListener("click", () => filters.classList.toggle("open"));
+    });
+  </script>
+</body>
+</html>

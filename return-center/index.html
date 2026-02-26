@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Return Center | Bella & Luxe</title>
+  <link rel="stylesheet" href="return-center.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Bella & Luxe</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/shop">Shop</a>
+      <a href="/return-policy">Return Policy</a>
+      <a href="/return-center" aria-current="page">Return Center</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="return-center-container">
+    <h2>Return Center</h2>
+    <p>We're here to make your return as easy as possible. Please follow the steps below to initiate your return.</p>
+
+    <!-- Step 1: Order Lookup -->
+    <section id="step-1" class="return-step active">
+      <h3>Step 1: Find Your Order</h3>
+      <form id="orderLookupForm">
+        <label for="orderNumber">Order Number *</label>
+        <input type="text" id="orderNumber" name="orderNumber" required placeholder="e.g., 123456789" />
+        
+        <label for="emailLookup">Email Address *</label>
+        <input type="email" id="emailLookup" name="emailLookup" required placeholder="you@example.com" />
+        
+        <button type="submit" class="btn-primary">Find Order</button>
+      </form>
+      <div id="orderLookupError" class="error-message" aria-live="polite"></div>
+    </section>
+
+    <!-- Step 2: Select Items -->
+    <section id="step-2" class="return-step">
+      <h3>Step 2: Select Items to Return</h3>
+      <form id="itemsReturnForm">
+        <p>Select the items you want to return and provide a reason:</p>
+        <div class="return-item" data-item-id="aria-crossbody">
+          <img src="https://placehold.co/80x80" alt="Aria Crossbody Bag" />
+          <div>
+            <strong>Aria Crossbody</strong> - Black<br />
+            Qty Purchased: 1<br />
+            <label for="returnQty1">Quantity to Return:</label>
+            <input type="number" id="returnQty1" name="returnQty1" min="0" max="1" value="0" />
+            <label for="reason1">Reason:</label>
+            <select id="reason1" name="reason1" disabled>
+              <option value="">Select reason</option>
+              <option value="defective">Defective / Damaged</option>
+              <option value="not-as-expected">Not as expected</option>
+              <option value="wrong-item">Wrong item received</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Add more items dynamically as needed -->
+
+        <button type="submit" class="btn-primary">Generate Return Label</button>
+      </form>
+      <div id="itemsReturnError" class="error-message" aria-live="polite"></div>
+    </section>
+
+    <!-- Step 3: Return Label -->
+    <section id="step-3" class="return-step">
+      <h3>Step 3: Print Your Return Label</h3>
+      <p>Thank you! Your return label has been generated. Please print it and attach it securely to your return package.</p>
+      <a href="#" id="printLabelBtn" class="btn-primary" target="_blank" rel="noopener">Print Return Label</a>
+      <p class="instructions">Pack your items securely and drop off the package at your nearest shipping location.</p>
+      <button id="startNewReturn" class="btn-secondary">Start a New Return</button>
+    </section>
+
+    <section class="return-help">
+      <h3>Need Help?</h3>
+      <p>If you have any questions, please contact our support team at <a href="mailto:returns@bellaluxe.com">returns@bellaluxe.com</a> or call +1 800 123 4567.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Bella & Luxe. All rights reserved.</p>
+  </footer>
+
+  <script src="return-center.js"></script>
+</body>
+</html>

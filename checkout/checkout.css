@@ -1,0 +1,437 @@
+/* Bella & Luxe Checkout Page Styles */
+
+:root {
+  --primary: #7b2d26;
+  --secondary: #5e201b;
+  --bg: #fff;
+  --light: #fdf9f7;
+  --gray: #555;
+  --muted: #999;
+  --radius: 12px;
+  --font: 'Georgia', serif;
+  --shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font);
+}
+
+body {
+  background: var(--bg);
+  color: var(--gray);
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+  position: relative;
+  padding-bottom: 60px;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--bg);
+  border-bottom: 1px solid #eee;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+}
+
+.site-header h1 {
+  color: var(--primary);
+  font-size: 1.6rem;
+  user-select: none;
+}
+
+.site-header nav a {
+  margin-left: 1.5rem;
+  color: var(--gray);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.site-header nav a:hover,
+.site-header nav a[aria-current='page'] {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.checkout-container {
+  max-width: 900px;
+  margin: 3rem auto 4rem;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+}
+
+/* Progress Bar */
+.progress-bar ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+  user-select: none;
+}
+
+.progress-bar li {
+  flex: 1;
+  position: relative;
+  text-align: center;
+  font-weight: 600;
+  font-size: 0.9rem;
+  color: var(--muted);
+  cursor: default;
+}
+
+.progress-bar li.active,
+.progress-bar li[aria-current='step'] {
+  color: var(--primary);
+}
+
+.progress-bar li::before {
+  content: '';
+  position: absolute;
+  top: 1.2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: var(--muted);
+  z-index: 1;
+}
+
+.progress-bar li.active::before,
+.progress-bar li[aria-current='step']::before {
+  background: var(--primary);
+}
+
+.progress-bar li + li::after {
+  content: '';
+  position: absolute;
+  top: 1.3rem;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: var(--muted);
+  z-index: 0;
+}
+
+.progress-bar li.active + li::after,
+.progress-bar li[aria-current='step'] + li::after {
+  background: var(--primary);
+}
+
+/* Steps */
+.checkout-step {
+  display: none;
+  animation: fadeIn 0.5s ease forwards;
+}
+
+.checkout-step.active {
+  display: block;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+/* Forms */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.input-group label {
+  font-weight: 600;
+  color: var(--primary);
+  font-size: 1rem;
+}
+
+.input-group input,
+.input-group select,
+textarea {
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: var(--radius);
+  font-family: var(--font);
+  transition: border-color 0.3s ease;
+}
+
+.input-group input:focus,
+.input-group select:focus,
+textarea:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.input-row {
+  display: flex;
+  gap: 1rem;
+}
+
+.input-row .half {
+  flex: 1;
+}
+
+fieldset {
+  border: 1px solid #eee;
+  padding: 1rem 1.5rem 1.5rem;
+  border-radius: var(--radius);
+}
+
+legend {
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 1.1rem;
+}
+
+/* Shipping Method */
+.radio-group {
+  margin-bottom: 1rem;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.radio-group input[type='radio'] {
+  margin-right: 0.75rem;
+  cursor: pointer;
+}
+
+.estimate {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-left: 0.5rem;
+}
+
+/* Payment Options */
+.payment-options label {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  user-select: none;
+}
+
+.payment-options input[type='radio'] {
+  cursor: pointer;
+}
+
+.payment-icon {
+  width: 40px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Hide card details by default if not selected */
+.payment-details {
+  margin-top: 1rem;
+  display: block;
+}
+
+.payment-details.hidden {
+  display: none;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary,
+.place-order-btn {
+  background-color: var(--primary);
+  color: white;
+  font-size: 1.2rem;
+  padding: 1rem 2.5rem;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+  user-select: none;
+}
+
+.btn-primary:hover,
+.place-order-btn:hover {
+  background-color: var(--secondary);
+}
+
+.btn-secondary {
+  background-color: #eee;
+  color: var(--primary);
+  margin-top: 1rem;
+}
+
+.btn-secondary:hover {
+  background-color: #ccc;
+}
+
+/* Order Review */
+.order-review h3 {
+  color: var(--primary);
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.review-products {
+  list-style: none;
+  margin-bottom: 2rem;
+}
+
+.review-products li {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+.review-products img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.review-products div {
+  font-size: 1rem;
+  color: var(--gray);
+}
+
+address {
+  font-style: normal;
+  font-size: 1rem;
+  color: var(--gray);
+  margin-bottom: 2rem;
+}
+
+.order-note label {
+  font-weight: 600;
+  color: var(--primary);
+  font-size: 1rem;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.order-note textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: var(--radius);
+  border: 1px solid #ccc;
+  resize: vertical;
+  font-family: var(--font);
+  font-size: 1rem;
+}
+
+/* Terms */
+.terms-text {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin-top: 1rem;
+  user-select: none;
+}
+
+.terms-text a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+.terms-text a:hover {
+  text-decoration: underline;
+}
+
+/* Help button */
+.help-btn {
+  position: fixed;
+  bottom: 70px;
+  right: 20px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  font-size: 1.6rem;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  user-select: none;
+  transition: background-color 0.3s ease;
+}
+
+.help-btn:hover {
+  background: var(--secondary);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .checkout-container {
+    padding: 1rem 1rem 3rem;
+    max-width: 100%;
+    margin: 1rem auto;
+  }
+
+  .progress-bar ul {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .progress-bar li {
+    text-align: left;
+    position: relative;
+    padding-left: 2rem;
+  }
+
+  .progress-bar li::before {
+    left: 0;
+    top: 5px;
+  }
+
+  .progress-bar li + li::after {
+    display: none;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .place-order-btn {
+    width: 100%;
+    padding: 1rem 0;
+    font-size: 1.1rem;
+  }
+
+  .input-row {
+    flex-direction: column;
+  }
+
+  .input-row .half {
+    width: 100%;
+  }
+
+  .help-btn {
+    bottom: 90px;
+    right: 16px;
+  }
+}

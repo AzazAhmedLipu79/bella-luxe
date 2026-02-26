@@ -1,0 +1,33 @@
+# Basic identity
+myhostname = mailserver.chanderdesh.com
+mydomain = chanderdesh.com
+myorigin = $mydomain
+
+# Network configuration
+inet_interfaces = all
+inet_protocols = ipv4
+
+# Domains we accept emails for
+mydestination = $myhostname, localhost.$mydomain, localhost
+
+# Outgoing mail relay settings
+relayhost =
+
+# Enable mailbox delivery
+home_mailbox = Maildir/
+
+# Allow only authenticated or trusted clients to relay
+smtpd_recipient_restrictions = 
+    permit_mynetworks,
+    reject_unauth_destination
+
+# Trusted networks (Docker subnet, local)
+mynetworks = 127.0.0.0/8 [::1]/128
+
+# TLS parameters (if needed later)
+# smtpd_tls_cert_file = /etc/ssl/certs/yourdomain.crt
+# smtpd_tls_key_file = /etc/ssl/private/yourdomain.key
+# smtpd_use_tls = yes
+
+# Logging
+maillog_file = /var/log/mail/mail.log

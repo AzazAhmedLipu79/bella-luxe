@@ -1,0 +1,11 @@
+# Service definitions
+smtp      inet  n       -       n       -       -       smtpd
+587       inet  n       -       n       -       -       smtpd
+33587     inet  n       -       n       -       -       smtpd
+32525     inet  n       -       n       -       -       smtpd
+postlog  unix  -       n       n       -       -       postlog
+
+relay	  unix	-	-	n	-	-	smtp
+flush     unix  -       -       n       1000?   0       flush
+trace	  unix	-	-	n	-	0	bounce
+verify	  unix	-	-	n	-	1	verify

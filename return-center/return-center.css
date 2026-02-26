@@ -1,0 +1,236 @@
+/* Bella & Luxe Return Center Styles */
+
+:root {
+  --primary: #7b2d26;
+  --secondary: #5e201b;
+  --bg: #fff;
+  --gray: #555;
+  --muted: #999;
+  --radius: 12px;
+  --font: 'Georgia', serif;
+  --shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font);
+}
+
+body {
+  background: var(--bg);
+  color: var(--gray);
+  font-size: 16px;
+  line-height: 1.7;
+  min-height: 100vh;
+  padding-bottom: 3rem;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: var(--bg);
+  border-bottom: 1px solid #eee;
+  box-shadow: var(--shadow);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.site-header h1 {
+  color: var(--primary);
+  font-size: 1.6rem;
+  user-select: none;
+}
+
+.site-header nav a {
+  margin-left: 1.5rem;
+  color: var(--gray);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.site-header nav a:hover,
+.site-header nav a[aria-current='page'] {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.return-center-container {
+  max-width: 700px;
+  margin: 3rem auto 4rem;
+  padding: 0 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  user-select: text;
+}
+
+.return-center-container h2 {
+  font-size: 2.2rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.return-center-container h3 {
+  font-size: 1.8rem;
+  color: var(--primary);
+  margin-bottom: 1rem;
+  font-weight: 600;
+  border-bottom: 2px solid var(--primary);
+  padding-bottom: 0.5rem;
+}
+
+.return-step {
+  display: none;
+}
+
+.return-step.active {
+  display: block;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+label {
+  font-weight: 600;
+  color: var(--primary);
+  font-size: 1rem;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select {
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: var(--radius);
+  font-family: var(--font);
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="number"]:focus,
+select:focus {
+  border-color: var(--primary);
+  outline: none;
+}
+
+.return-item {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  border: 1px solid #eee;
+  padding: 1rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.return-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: var(--radius);
+  flex-shrink: 0;
+}
+
+.return-item div {
+  flex: 1;
+}
+
+.return-item label {
+  margin-top: 0.5rem;
+  display: block;
+}
+
+button.btn-primary,
+button.btn-secondary,
+a.btn-primary {
+  background-color: var(--primary);
+  color: white;
+  font-size: 1.2rem;
+  padding: 1rem 2rem;
+  border-radius: var(--radius);
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  transition: background-color 0.3s ease;
+  user-select: none;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+button.btn-primary:hover,
+a.btn-primary:hover {
+  background-color: var(--secondary);
+}
+
+button.btn-secondary {
+  background-color: #eee;
+  color: var(--primary);
+  margin-top: 1rem;
+}
+
+button.btn-secondary:hover {
+  background-color: #ccc;
+}
+
+.error-message {
+  color: #d90429;
+  font-weight: 600;
+  margin-top: -0.5rem;
+  margin-bottom: 1rem;
+}
+
+.return-help {
+  background: var(--light);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  font-size: 1.1rem;
+  color: var(--gray);
+}
+
+.return-help h3 {
+  margin-bottom: 1rem;
+  color: var(--primary);
+}
+
+.return-help a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+
+.return-help a:hover {
+  color: var(--secondary);
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .return-center-container {
+    margin: 2rem 1rem 3rem;
+    padding: 0 1rem;
+  }
+
+  .return-center-container h2 {
+    font-size: 1.8rem;
+  }
+
+  .return-center-container h3 {
+    font-size: 1.5rem;
+  }
+}

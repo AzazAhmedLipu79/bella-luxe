@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Checkout | Bella & Luxe</title>
+  <link rel="stylesheet" href="checkout.css" />
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Bella & Luxe</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/shop">Shop</a>
+      <a href="/cart">Cart</a>
+      <a href="/checkout" aria-current="page">Checkout</a>
+    </nav>
+  </header>
+
+  <main class="checkout-container">
+    <!-- Progress Bar -->
+    <nav class="progress-bar" aria-label="Checkout progress">
+      <ul>
+        <li class="active" aria-current="step">Billing & Shipping</li>
+        <li>Shipping Method</li>
+        <li>Payment Method</li>
+        <li>Review & Place Order</li>
+      </ul>
+    </nav>
+
+    <!-- Step 1: Billing & Shipping -->
+    <section class="checkout-step active" data-step="1" aria-label="Billing and Shipping Information">
+      <h2>Billing & Shipping Address</h2>
+      <form id="billing-shipping-form" autocomplete="on" novalidate>
+        <div class="input-group">
+          <label for="firstName">First Name *</label>
+          <input type="text" id="firstName" name="firstName" required autocomplete="given-name" />
+        </div>
+        <div class="input-group">
+          <label for="lastName">Last Name *</label>
+          <input type="text" id="lastName" name="lastName" required autocomplete="family-name" />
+        </div>
+        <div class="input-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" name="email" required autocomplete="email" />
+        </div>
+        <div class="input-group">
+          <label for="phone">Phone Number (Optional)</label>
+          <input type="tel" id="phone" name="phone" autocomplete="tel" />
+        </div>
+
+        <fieldset>
+          <legend>Shipping Address</legend>
+
+          <div class="input-group full-width">
+            <label for="country">Country *</label>
+            <select id="country" name="country" required autocomplete="country">
+              <option value="">Select your country</option>
+              <option value="US">United States</option>
+              <option value="CA">Canada</option>
+              <!-- Add more countries as needed -->
+            </select>
+          </div>
+
+          <div class="input-group full-width">
+            <label for="street">Street Address *</label>
+            <input type="text" id="street" name="street" required autocomplete="address-line1" />
+          </div>
+
+          <div class="input-group">
+            <label for="city">City *</label>
+            <input type="text" id="city" name="city" required autocomplete="address-level2" />
+          </div>
+
+          <div class="input-group">
+            <label for="state">State / Province *</label>
+            <input type="text" id="state" name="state" required autocomplete="address-level1" />
+          </div>
+
+          <div class="input-group">
+            <label for="zip">ZIP / Postal Code *</label>
+            <input type="text" id="zip" name="zip" required autocomplete="postal-code" />
+          </div>
+
+          <div class="input-group full-width">
+            <label><input type="checkbox" id="sameAsBilling" /> Shipping address same as billing</label>
+          </div>
+        </fieldset>
+
+        <button type="button" class="btn-primary next-step">Next</button>
+      </form>
+    </section>
+
+    <!-- Step 2: Shipping Method -->
+    <section class="checkout-step" data-step="2" aria-label="Shipping Method">
+      <h2>Shipping Method</h2>
+      <form id="shipping-method-form" novalidate>
+        <div class="radio-group">
+          <label><input type="radio" name="shippingMethod" value="standard" checked /> Standard Shipping (Free) <span class="estimate">Arrives in 4-7 business days</span></label>
+        </div>
+        <div class="radio-group">
+          <label><input type="radio" name="shippingMethod" value="flatRate" /> Flat Rate Shipping - $15 <span class="estimate">Arrives in 2-5 business days</span></label>
+        </div>
+        <div class="radio-group">
+          <label><input type="radio" name="shippingMethod" value="express" /> Express Shipping (DHL Express +$10) <span class="estimate">Arrives in 1-2 business days</span></label>
+        </div>
+
+        <button type="button" class="btn-primary next-step">Next</button>
+        <button type="button" class="btn-secondary prev-step">Back</button>
+      </form>
+    </section>
+
+    <!-- Step 3: Payment Method -->
+    <section class="checkout-step" data-step="3" aria-label="Payment Method">
+      <h2>Payment Method</h2>
+      <form id="payment-form" novalidate>
+        <div class="payment-options">
+          <label>
+            <input type="radio" name="paymentMethod" value="card" checked />
+            Credit / Debit Card
+            <img src="images/visa.png" alt="Visa" class="payment-icon" />
+            <img src="images/mastercard.png" alt="MasterCard" class="payment-icon" />
+          </label>
+          <label>
+            <input type="radio" name="paymentMethod" value="paypal" />
+            PayPal
+            <img src="images/paypal.png" alt="PayPal" class="payment-icon" />
+          </label>
+          <label>
+            <input type="radio" name="paymentMethod" value="applepay" disabled />
+            Apple Pay (Coming Soon)
+          </label>
+          <label>
+            <input type="radio" name="paymentMethod" value="googlepay" disabled />
+            Google Pay (Coming Soon)
+          </label>
+        </div>
+
+        <div id="card-details" class="payment-details">
+          <div class="input-group">
+            <label for="cardNumber">Card Number *</label>
+            <input type="text" id="cardNumber" name="cardNumber" maxlength="19" placeholder="1234 5678 9012 3456" autocomplete="cc-number" required />
+          </div>
+          <div class="input-row">
+            <div class="input-group half">
+              <label for="expiryDate">Expiry Date *</label>
+              <input type="text" id="expiryDate" name="expiryDate" placeholder="MM/YY" autocomplete="cc-exp" maxlength="5" required />
+            </div>
+            <div class="input-group half">
+              <label for="cvv">CVV *</label>
+              <input type="password" id="cvv" name="cvv" maxlength="4" autocomplete="cc-csc" required />
+            </div>
+          </div>
+        </div>
+
+        <button type="button" class="btn-primary next-step">Next</button>
+        <button type="button" class="btn-secondary prev-step">Back</button>
+      </form>
+    </section>
+
+    <!-- Step 4: Review & Place Order -->
+    <section class="checkout-step" data-step="4" aria-label="Review and Place Order">
+      <h2>Review & Place Order</h2>
+
+      <section class="order-review">
+        <h3>Order Summary</h3>
+        <ul class="review-products">
+          <li>
+            <img src="https://placehold.co/80x80" alt="Aria Crossbody" />
+            <div>
+              <strong>Aria Crossbody</strong> - Black<br />
+              Qty: 1<br />
+              Price: $295
+            </div>
+          </li>
+          <!-- Add other products dynamically -->
+        </ul>
+
+        <h3>Shipping Address</h3>
+        <address>
+          Luca Moretti<br />
+          123 Via Firenze<br />
+          Florence, Italy, 50123<br />
+          United States
+        </address>
+
+        <h3>Shipping Method</h3>
+        <p>Express Shipping (DHL Express +$10) - Arrives in 1-2 business days</p>
+
+        <h3>Total</h3>
+        <p><strong>$320.00</strong></p>
+
+        <div class="order-note">
+          <label for="orderNote">Add a note (optional)</label><br />
+          <textarea id="orderNote" name="orderNote" rows="3" placeholder="This is a gift"></textarea>
+        </div>
+
+        <button class="btn-primary place-order-btn">Place Order</button>
+        <p class="terms-text">
+          By placing your order, you agree to our <a href="/terms">Terms and Return Policy</a>.
+        </p>
+      </section>
+    </section>
+  </main>
+
+  <button class="help-btn" aria-label="Live chat help">
+    <i class="fa fa-comments"></i> Help
+  </button>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Bella & Luxe. All rights reserved.</p>
+  </footer>
+
+  <script>
+    
+    document.addEventListener('DOMContentLoaded', () => {
+        const steps = document.querySelectorAll('.checkout-step');
+        const progressItems = document.querySelectorAll('.progress-bar li');
+        const btnNext = document.querySelectorAll('.next-step');
+        const btnPrev = document.querySelectorAll('.prev-step');
+        const paymentRadios = document.querySelectorAll('input[name="paymentMethod"]');
+        const cardDetails = document.getElementById('card-details');
+
+        let currentStep = 0;
+
+        function showStep(index) {
+            steps.forEach((step, i) => {
+            step.classList.toggle('active', i === index);
+            progressItems[i].classList.toggle('active', i <= index);
+            if (i === index) {
+                progressItems[i].setAttribute('aria-current', 'step');
+            } else {
+                progressItems[i].removeAttribute('aria-current');
+            }
+            });
+        }
+
+        btnNext.forEach(btn => {
+            btn.addEventListener('click', () => {
+            if (currentStep < steps.length - 1) {
+                currentStep++;
+                showStep(currentStep);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+            });
+        });
+
+        btnPrev.forEach(btn => {
+            btn.addEventListener('click', () => {
+            if (currentStep > 0) {
+                currentStep--;
+                showStep(currentStep);
+                window.scrollTo({ top: 0, behavior: 'smooth' });
+            }
+            });
+        });
+
+        // Payment method toggle for card details
+        function toggleCardDetails() {
+            const selected = document.querySelector('input[name="paymentMethod"]:checked').value;
+            if (selected === 'card') {
+            cardDetails.classList.remove('hidden');
+            } else {
+            cardDetails.classList.add('hidden');
+            }
+        }
+
+        paymentRadios.forEach(radio => {
+            radio.addEventListener('change', toggleCardDetails);
+        });
+
+        // Initialize
+        showStep(currentStep);
+        toggleCardDetails();
+
+        // Optional: Help button click
+        const helpBtn = document.querySelector('.help-btn');
+        if (helpBtn) {
+            helpBtn.addEventListener('click', () => {
+            alert('Need help? Contact our support at support@bellaluxe.com or call +1 800 123 4567.');
+            });
+        }
+        });
+
+  </script>
+</body>
+</html>

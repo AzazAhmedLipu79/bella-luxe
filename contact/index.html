@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Us | Bella & Luxe</title>
+  <link rel="stylesheet" href="faq-contact.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Bella & Luxe</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/shop">Shop</a>
+      <a href="/about">About Us</a>
+      <a href="/faq">FAQ</a>
+      <a href="/contact" aria-current="page">Contact</a>
+    </nav>
+  </header>
+
+  <main class="contact-container">
+    <h2>Get in Touch</h2>
+    <p>We're here to help! Whether you have a question about your order, need assistance with returns, or simply want to say hello — we’d love to hear from you.</p>
+
+    <section class="contact-form-section">
+      <h3>Contact Form</h3>
+      <form action="/submit-contact" method="POST" class="contact-form">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" name="fullname" required />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" required />
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button type="submit" class="btn-primary">Send Message</button>
+      </form>
+    </section>
+    <section class="contact-info">
+      <h3>Email Support</h3>
+      <p><strong>General inquiries:</strong> <a href="mailto:hello@yourbrand.com">hello@yourbrand.com</a></p>
+      <p><strong>Returns & exchanges:</strong> <a href="mailto:returns@yourbrand.com">returns@yourbrand.com</a></p>
+      <p><em>We typically respond within 1 business day.</em></p>
+    </section>
+
+    <section class="support-hours">
+      <h3>Customer Support Hours</h3>
+      <p>Monday – Friday: 9 AM – 5 PM (EST)<br />Closed on weekends & public holidays</p>
+    </section>
+
+    <section class="business-address">
+      <h3>Business Address</h3>
+      <address>
+        YourBrand Inc.<br />
+        1234 Leather Lane<br />
+        New York, NY 10001<br />
+        USA
+      </address>
+    </section>
+
+    
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Bella & Luxe. All rights reserved.</p>
+  </footer>
+</body>
+</html>

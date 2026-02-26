@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  smtp-server:
+    build: .
+    container_name: smtp-server
+    ports:
+      - "33587:587"    # Outbound SMTP (custom)
+      - "32525:25"     # Inbound SMTP (custom or standard)
+    volumes:
+      - ./config:/etc/postfix
+      - ./logs:/var/log/mail
+      - ./data/mail:/var/mail
+    restart: no

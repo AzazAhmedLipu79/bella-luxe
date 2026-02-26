@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella Tote – Classic Black | Bella & Luxe</title>
+  <link rel="stylesheet" href="pdp.css">
+</head>
+<body>
+  <header class="shop-header">
+    <h1>Bella & Luxe</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/shop">Shop</a>
+      <a href="#cart">Cart</a>
+    </nav>
+  </header>
+
+  <main class="pdp-container">
+    <!-- Image Gallery -->
+    <section class="gallery">
+      <div class="main-image">
+        <img src="https://placehold.co/400x500" alt="Bella Tote Front View">
+      </div>
+      <div class="thumbnails">
+        <img src="https://placehold.co/80x100" alt="Front View">
+        <img src="https://placehold.co/80x100" alt="Back View">
+        <img src="https://placehold.co/80x100" alt="On Model">
+        <img src="https://placehold.co/80x100" alt="Leather Detail">
+      </div>
+    </section>
+
+    <!-- Product Info -->
+    <section class="product-info">
+      <h2>Bella Tote – Classic Black</h2>
+      <p class="sku">SKU: BLT-001-BLK</p>
+
+      <div class="price">
+        <span class="current-price">$279</span>
+        <span class="original-price">$379</span>
+        <span class="discount">Save 26%</span>
+      </div>
+
+      <p class="short-description">A timeless, structured tote handcrafted from full-grain Italian leather, designed for elegance and utility.</p>
+
+      <!-- Options -->
+      <div class="options">
+        <div class="color-selector">
+          <span>Color:</span>
+          <button class="color black"></button>
+          <button class="color brown"></button>
+          <button class="color tan"></button>
+        </div>
+
+        <div class="quantity-selector">
+          <span>Qty:</span>
+          <button>-</button>
+          <input type="number" value="1">
+          <button>+</button>
+        </div>
+      </div>
+
+      <!-- CTA Buttons -->
+      <div class="actions">
+        <button class="add-to-cart">Add to Cart</button>
+        <button class="buy-now">Buy Now</button>
+      </div>
+
+      <!-- Highlights -->
+      <ul class="highlights">
+        <li>✅ 100% Full-Grain Italian Leather</li>
+        <li>✋ Hand-stitched in Florence, Italy</li>
+        <li>👜 Holds a 13” laptop & daily essentials</li>
+        <li>📦 Free Shipping & Easy Returns in USA</li>
+        <li>💼 Lifetime Leather Warranty</li>
+      </ul>
+
+      <!-- Trust Badges -->
+      <div class="trust-badges">
+        <span>🔒 Secure Checkout</span>
+        <span>🇺🇸 Ships from USA</span>
+        <span>↩️ 30-Day Returns</span>
+      </div>
+    </section>
+  </main>
+
+  <!-- Description Tabs -->
+  <section class="product-tabs">
+    <div class="tabs">
+      <button class="tab active">Description</button>
+      <button class="tab">Materials & Care</button>
+      <button class="tab">Shipping & Returns</button>
+    </div>
+    <div class="tab-content">
+      <div class="tab-panel active">
+        <p>Our Bella Tote is designed for the modern woman who values luxury and functionality. Dimensions: 14" x 11" x 5" (35.5cm x 28cm x 13cm)</p>
+      </div>
+      <div class="tab-panel">
+        <p>Crafted from 100% full-grain leather. Wipe clean with soft damp cloth. Do not machine wash.</p>
+      </div>
+      <div class="tab-panel">
+        <p>Ships in 2–3 business days via FedEx. Free returns within 30 days of delivery.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Share -->
+  <section class="social-share">
+    <p>Share:</p>
+    <a href="#">Facebook</a>
+    <a href="#">Instagram</a>
+    <a href="#">Pinterest</a>
+  </section>
+
+  <!-- Related Products -->
+  <section class="related-products">
+    <h3>You May Also Like</h3>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="https://placehold.co/250x300" alt="Roma Crossbody">
+        <h4>Roma Crossbody</h4>
+        <p>$249</p>
+      </div>
+      <div class="product-card">
+        <img src="https://placehold.co/250x300" alt="Venice Clutch">
+        <h4>Venice Clutch</h4>
+        <p>$199</p>
+      </div>
+      <div class="product-card">
+        <img src="https://placehold.co/250x300" alt="Sienna Shoulder Bag">
+        <h4>Sienna Shoulder</h4>
+        <p>$289</p>
+      </div>
+      <div class="product-card">
+        <img src="https://placehold.co/250x300" alt="Florence Satchel">
+        <h4>Florence Satchel</h4>
+        <p>$329</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="shop-footer">
+    <p>&copy; 2025 Bella & Luxe. All rights reserved.</p>
+  </footer>
+
+  <script>
+    
+        document.addEventListener('DOMContentLoaded', () => { 
+  // Tabs Switching
+  const tabs = document.querySelectorAll('.product-tabs .tab');
+  const panels = document.querySelectorAll('.product-tabs .tab-panel');
+  tabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => {
+      tabs.forEach(t => t.classList.remove('active'));
+      panels.forEach(p => p.classList.remove('active'));
+      tab.classList.add('active');
+      panels[i].classList.add('active');
+    });
+  });
+
+  // Quantity Selector
+  const quantityInput = document.querySelector('.quantity-selector input');
+  const btnMinus = document.querySelector('.quantity-selector button:nth-child(2)');
+  const btnPlus = document.querySelector('.quantity-selector button:nth-child(4)');
+
+  btnMinus.addEventListener('click', () => {
+    let val = parseInt(quantityInput.value) || 1;
+    if (val > 1) quantityInput.value = val - 1;
+  });
+
+  btnPlus.addEventListener('click', () => {
+    let val = parseInt(quantityInput.value) || 1;
+    quantityInput.value = val + 1;
+  });
+
+  // Filters Collapsible (if exists)
+  const filters = document.querySelector('.filters');
+  if (filters) {
+    const toggle = filters.querySelector('h2');
+    toggle.addEventListener('click', () => filters.classList.toggle('open'));
+  }
+
+  // Sync Fixed Bottom Bar Buttons with Main Buttons
+  const fixedAddToCartBtn = document.querySelector('.fixed-action-bar .add-to-cart');
+  const fixedBuyNowBtn = document.querySelector('.fixed-action-bar .buy-now');
+  const mainAddToCartBtn = document.querySelector('.actions .add-to-cart');
+  const mainBuyNowBtn = document.querySelector('.actions .buy-now');
+
+  if (fixedAddToCartBtn && mainAddToCartBtn) {
+    fixedAddToCartBtn.addEventListener('click', () => mainAddToCartBtn.click());
+  }
+  if (fixedBuyNowBtn && mainBuyNowBtn) {
+    fixedBuyNowBtn.addEventListener('click', () => mainBuyNowBtn.click());
+  }
+});
+
+
+  </script>
+</body>
+</html>

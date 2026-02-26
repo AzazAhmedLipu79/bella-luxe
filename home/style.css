@@ -1,0 +1,303 @@
+/* Refined Premium Style for Bella & Luxe */
+
+:root {
+  --primary: #7b2d26;
+  --accent: #d9c5b2;
+  --light: #fdf9f7;
+  --dark: #1a1a1a;
+  --gray: #777;
+  --bg: #fff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--dark);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  border-radius: 10px;
+}
+
+header.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.header h1 {
+  font-size: 1.8rem;
+  letter-spacing: 2px;
+  color: var(--dark);
+}
+
+.header nav a {
+  text-decoration: none;
+  color: var(--dark);
+  margin-left: 20px;
+  font-weight: 600;
+}
+
+.hero {
+  text-align: center;
+  margin: 0 auto;
+  background: var(--light);
+  padding: 4rem 1rem;
+}
+
+.hero img {
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.hero h2 {
+  margin-top: 2rem;
+  font-size: 2rem;
+  color: var(--primary);
+}
+
+.hero p {
+  margin: 1rem auto;
+  max-width: 500px;
+  color: var(--gray);
+}
+
+.cta {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.cta:hover {
+  background: #5e201b;
+}
+
+.collections, .about, .why-us, .testimonials, .limited, .lookbook, .newsletter {
+  padding: 4rem 1.5rem;
+  text-align: center;
+}
+
+.collections h3,
+.about h3,
+.why-us h3,
+.testimonials h3,
+.limited h3,
+.lookbook h3,
+.newsletter h3 {
+  font-size: 1.8rem;
+  margin-bottom: 2rem;
+  color: var(--dark);
+}
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.product-card {
+  width: 250px;
+  background: #f8f8f8;
+  padding: 1rem;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+  transition: transform 0.2s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card h4 {
+  margin: 0.5rem 0;
+  font-size: 1.1rem;
+  color: var(--primary);
+}
+
+.product-card p {
+  font-size: 1rem;
+  color: var(--gray);
+}
+
+.product-card button {
+  margin-top: 1rem;
+  padding: 0.6rem 1.2rem;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.about {
+  background: var(--light);
+  padding: 2rem 1rem;
+}
+
+.about p {
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+  color: var(--gray);
+}
+
+.about a {
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.benefits {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.benefits div {
+  max-width: 250px;
+  background: #f7f7f7;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.04);
+}
+
+.carousel {
+  display: flex;
+  gap: 2rem;
+  overflow-x: auto;
+  justify-content: center;
+  padding: 1rem;
+  scroll-snap-type: x mandatory;
+}
+
+.testimonials {
+  background: var(--light);
+  padding: 2rem 1rem; 
+}
+
+.testimonial {
+  flex: none;
+  scroll-snap-align: center;
+  background: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  max-width: 250px;
+  text-align: center;
+}
+
+.testimonial span {
+  display: block;
+  margin-top: 0.5rem;
+  color: #f5a623;
+  font-size: 1.2rem;
+}
+
+
+
+.limited p {
+  max-width: 600px;
+  margin: 1rem auto;
+  color: var(--gray);
+}
+
+.lookbook .logos {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+
+.lookbook {
+  background: var(--light);
+  padding: 2rem 1rem;
+}
+
+.lookbook a {
+  display: inline-block;
+  margin-top: 1rem;
+  color: var(--primary);
+  font-weight: bold;
+  text-decoration: none;
+}
+ 
+
+.newsletter form {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.newsletter input[type=email] {
+  padding: 0.8rem;
+  width: 280px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.newsletter button {
+  padding: 0.8rem 1.2rem;
+  background: var(--dark);
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+footer {
+  background: #f5f5f5;
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+footer nav a {
+  color: var(--gray);
+  margin: 0 0.5rem;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .product-grid,
+  .benefits,
+  .carousel {
+    flex-direction: column;
+    align-items: center;
+  }
+  .header {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}

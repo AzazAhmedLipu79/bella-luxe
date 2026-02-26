@@ -1,0 +1,165 @@
+Apr 12 10:38:55 mailserver postfix[11]: Postfix is using backwards-compatible default settings
+Apr 12 10:38:55 mailserver postfix[11]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:38:55 mailserver postfix[11]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:38:58 mailserver postfix[11]: Postfix is using backwards-compatible default settings
+Apr 12 10:38:58 mailserver postfix[11]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:38:58 mailserver postfix[11]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:39:01 mailserver postfix[11]: Postfix is using backwards-compatible default settings
+Apr 12 10:39:01 mailserver postfix[11]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:39:01 mailserver postfix[11]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:39:04 mailserver postfix[11]: Postfix is using backwards-compatible default settings
+Apr 12 10:39:04 mailserver postfix[11]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:39:04 mailserver postfix[11]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:39:08 mailserver postfix[11]: Postfix is using backwards-compatible default settings
+Apr 12 10:39:08 mailserver postfix[11]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:39:08 mailserver postfix[11]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:39:12 mailserver postfix[11]: Postfix is using backwards-compatible default settings
+Apr 12 10:39:12 mailserver postfix[11]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:39:12 mailserver postfix[11]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:39:17 mailserver postfix[11]: Postfix is using backwards-compatible default settings
+Apr 12 10:39:17 mailserver postfix[11]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:39:17 mailserver postfix[11]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:39:26 mailserver postfix[11]: Postfix is using backwards-compatible default settings
+Apr 12 10:39:26 mailserver postfix[11]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:39:26 mailserver postfix[11]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:39:42 mailserver postfix[11]: Postfix is using backwards-compatible default settings
+Apr 12 10:39:42 mailserver postfix[11]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:39:42 mailserver postfix[11]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:40:10 mailserver postfix[11]: Postfix is using backwards-compatible default settings
+Apr 12 10:40:10 mailserver postfix[11]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:40:10 mailserver postfix[11]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:40:45 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:40:45 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:40:45 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:40:49 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:40:49 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:40:49 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:40:52 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:40:52 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:40:52 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:40:56 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:40:56 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:40:56 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:41:00 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:41:00 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:41:00 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:41:05 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:41:05 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:41:05 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:41:11 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:41:11 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:41:11 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:41:21 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:41:21 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:41:21 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:41:48 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:41:48 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:41:48 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:41:51 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:41:51 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:41:51 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:41:54 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:41:54 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:41:54 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:41:58 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:41:58 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:41:58 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:01 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:01 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:01 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:06 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:06 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:06 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:12 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:12 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:12 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:21 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:21 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:21 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:37 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:37 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:37 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:41 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:41 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:41 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:45 mailserver postfix[16]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:45 mailserver postfix[16]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:45 mailserver postfix[16]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:48 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:48 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:48 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:52 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:52 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:52 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:55 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:55 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:55 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:42:59 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:42:59 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:42:59 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:43:05 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:43:05 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:43:05 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:43:15 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:43:15 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:43:15 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:43:32 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:43:32 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:43:32 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:44:01 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:44:01 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:44:01 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:44:56 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:44:56 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:44:56 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:45:59 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:45:59 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:45:59 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:47:02 mailserver postfix[14]: Postfix is using backwards-compatible default settings
+Apr 12 10:47:02 mailserver postfix[14]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:47:02 mailserver postfix[14]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:48:07 mailserver postfix[18]: Postfix is using backwards-compatible default settings
+Apr 12 10:48:07 mailserver postfix[18]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:48:07 mailserver postfix[18]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:49:11 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:49:11 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:49:11 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:50:14 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:50:14 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:50:14 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:50:27 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:50:27 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:50:27 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:50:44 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:50:44 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:50:44 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:50:50 mailserver postfix[17]: Postfix is using backwards-compatible default settings
+Apr 12 10:50:50 mailserver postfix[17]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:50:50 mailserver postfix[17]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:51:57 mailserver postfix[21]: Postfix is using backwards-compatible default settings
+Apr 12 10:51:57 mailserver postfix[21]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:51:57 mailserver postfix[21]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:52:09 mailserver postfix[21]: Postfix is using backwards-compatible default settings
+Apr 12 10:52:09 mailserver postfix[21]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:52:09 mailserver postfix[21]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:52:41 mailserver postfix[21]: Postfix is using backwards-compatible default settings
+Apr 12 10:52:41 mailserver postfix[21]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:52:41 mailserver postfix[21]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:52:45 mailserver postfix[21]: Postfix is using backwards-compatible default settings
+Apr 12 10:52:45 mailserver postfix[21]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:52:45 mailserver postfix[21]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:52:58 mailserver postfix[21]: Postfix is using backwards-compatible default settings
+Apr 12 10:52:58 mailserver postfix[21]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:52:58 mailserver postfix[21]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:58:46 mailserver postfix[22]: Postfix is using backwards-compatible default settings
+Apr 12 10:58:46 mailserver postfix[22]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:58:46 mailserver postfix[22]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:58:47 mailserver postfix[65]: Postfix is using backwards-compatible default settings
+Apr 12 10:58:47 mailserver postfix[65]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:58:47 mailserver postfix[65]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:59:03 mailserver postfix[21]: Postfix is using backwards-compatible default settings
+Apr 12 10:59:03 mailserver postfix[21]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:59:03 mailserver postfix[21]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"
+Apr 12 10:59:04 mailserver postfix[60]: Postfix is using backwards-compatible default settings
+Apr 12 10:59:04 mailserver postfix[60]: See http://www.postfix.org/COMPATIBILITY_README.html for details
+Apr 12 10:59:04 mailserver postfix[60]: To disable backwards compatibility use "postconf compatibility_level=3.6" and "postfix reload"

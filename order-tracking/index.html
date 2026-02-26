@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Order Tracking | Bella & Luxe</title>
+  <link rel="stylesheet" href="order-tracking.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Bella & Luxe</h1>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/shop">Shop</a>
+      <a href="/order-tracking" aria-current="page">Order Tracking</a>
+      <a href="/contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="tracking-container">
+    <h2>Track Your Order</h2>
+    <p>Enter your order number and email address below to see the status of your shipment.</p>
+
+    <form id="trackingForm">
+      <label for="orderNumber">Order Number *</label>
+      <input type="text" id="orderNumber" name="orderNumber" required placeholder="e.g., 123456789" />
+
+      <label for="email">Email Address *</label>
+      <input type="email" id="email" name="email" required placeholder="you@example.com" />
+
+      <button type="submit" class="btn-primary">Track Order</button>
+    </form>
+
+    <section id="trackingResult" class="tracking-result" aria-live="polite" role="region" hidden>
+      <!-- Filled dynamically -->
+    </section>
+
+    <section class="tracking-help">
+      <h3>Need Assistance?</h3>
+      <p>If you have questions about your order, please contact us at <a href="mailto:support@bellaluxe.com">support@bellaluxe.com</a> or call +1 800 123 4567.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 Bella & Luxe. All rights reserved.</p>
+  </footer>
+
+  <script src="order-tracking.js"></script>
+</body>
+</html>
